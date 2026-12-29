@@ -2,6 +2,10 @@
 
 Junior Android developer from Gaza, Palestine. I build Android apps in Java, and I hold a degree in Information and Communication Technology.
 
+## Projects
+
+- [**store-app**](https://github.com/mostafa-alaila/store-app): Android shopping app in Java with a PHP and MySQL backend. Search, favorites, cart and orders.
+
 ## Skills
 
 Java, Android Studio, Retrofit, Firebase, PHP, MySQL
