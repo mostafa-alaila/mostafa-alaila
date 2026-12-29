@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Mostafa
 
-<!--
-**alaila-mostafa/alaila-mostafa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Android developer from Gaza, Palestine. I build Android apps in Java, and I hold a degree in Information and Communication Technology.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Java, Android Studio, Retrofit, Firebase, PHP, MySQL
+
+I also translate between Arabic and English, and transcribe Arabic audio.
+
+## Contact
+
+- Email: alailamostafa228@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mostafa-alaila-6b64a41a3/
+
+Open to remote work.
