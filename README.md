@@ -5,6 +5,7 @@ Android developer from Gaza, Palestine. I build Android apps in Java, and I hold
 ## Projects
 
 - [**store-app**](https://github.com/mostafa-alaila/store-app): Android shopping app in Java with a PHP and MySQL backend. Search, favorites, cart and orders.
+- [**dardasha**](https://github.com/mostafa-alaila/dardasha): Real-time Android chat app in Java with Firebase Authentication and Realtime Database.
 
 ## Skills
 
